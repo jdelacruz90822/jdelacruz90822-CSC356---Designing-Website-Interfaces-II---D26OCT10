@@ -12,7 +12,7 @@
         <a class="logo" href="index.php">Cinthia's Adventures</a>
         <nav aria-label="Main navigation">
             <a href="index.php">Home</a>
-            <a href="application.php">Pilot Application</a>
+            <a href="application.php">Become a Mars Pilot</a>
         </nav>
     </header>
 
