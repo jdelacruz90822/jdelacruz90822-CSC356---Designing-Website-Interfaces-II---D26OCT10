@@ -1,0 +1,140 @@
+
+        /* Remove default browser spacing. */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Main page appearance. */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(
+                135deg,
+                #101827,
+                #26364c,
+                #572b29
+            );
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* Navigation menu. */
+        nav {
+            background: #101827;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav h2 {
+            color: #e6b87a;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            color: #e6b87a;
+        }
+
+        /* Main countdown section. */
+        .countdown-container {
+            max-width: 850px;
+            margin: 65px auto;
+            padding: 40px 25px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 15px;
+        }
+
+        .countdown-container h1 {
+            color: #e6b87a;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Countdown clock layout. */
+        .clock {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 35px 0;
+        }
+
+        .clock-box {
+            background: #e6b87a;
+            color: #172033;
+            width: 130px;
+            padding: 22px 10px;
+            border-radius: 12px;
+        }
+
+        .clock-box span {
+            display: block;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .clock-box p {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        /* Message displayed according to remaining time. */
+        .travel-message {
+            color: #ffd69a;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 25px 0;
+        }
+
+        .departure-info {
+            line-height: 1.9;
+            margin-top: 25px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #dddddd;
+        }
+
+        /* Adjust the layout for smaller screens. */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .countdown-container {
+                margin: 30px 15px;
+            }
+
+            .countdown-container h1 {
+                font-size: 28px;
+            }
+
+            .clock-box {
+                width: 115px;
+            }
+        }
