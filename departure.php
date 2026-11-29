@@ -72,6 +72,7 @@ $departureTime = $nextDeparture->format("g:i A");
             <a href="index.php">Home</a>
             <a href="application.php">Become a Mars Pilot</a>
             <a href="departure.php">Mars Departure</a>
+            <a href="login.php">Employee Login</a>
         </div>
     </nav>
 

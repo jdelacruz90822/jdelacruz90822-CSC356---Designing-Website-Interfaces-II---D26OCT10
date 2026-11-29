@@ -9,6 +9,7 @@
 
     <!-- Connect the CSS design file -->
     <link rel="stylesheet" href="style.css">
+    <script src="login.js" defer></script>
 </head>
 
 <body>
@@ -24,6 +25,7 @@
             <a href="application.php">Become a Mars Pilot</a>
             <a href="index.php">Home</a>
             <a href="departure.php">Mars Departure Countdown</a>
+            <a href="login.php">Employee Login</a>
         </nav>
 
     </header>

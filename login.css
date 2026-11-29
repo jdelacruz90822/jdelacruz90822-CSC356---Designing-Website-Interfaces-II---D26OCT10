@@ -1,0 +1,159 @@
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #081326, #172b4d, #34234f);
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+header {
+    background: #081326;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #f6c96b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #f6c96b;
+}
+
+/* Login box */
+
+.login-card {
+    width: 90%;
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 40px;
+    background: rgba(9, 20, 42, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+}
+
+.login-card h1 {
+    color: #f6c96b;
+    text-align: center;
+}
+
+.login-card p {
+    text-align: center;
+    color: #c4d0e6;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 7px;
+    border: none;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #f6c96b;
+}
+
+/* Login button */
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #f6c96b;
+    color: #081326;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffdc91;
+}
+
+#validationMessage,
+.message {
+    color: #ff9999;
+    margin-top: 15px;
+}
+
+
+/* Employee Dashboard Layout */
+
+.dashboard {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+/* Dashboard information cards */
+
+.dashboard-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 250px;
+    margin: 10px;
+    padding: 25px;
+    background: #102344;
+    border: 1px solid #f6c96b;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.dashboard-card h2 {
+    color: #f6c96b;
+}
+
+.dashboard-card p,
+.dashboard-card li {
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+.dashboard-card h1 {
+    color: #f6c96b;
+    font-size: 40px;
+}
+
+/* Dashboard heading */
+
+.dashboard > h1 {
+    color: #f6c96b;
+}
+
+.dashboard > p {
+    color: #ffffff;
+}
+
+/* Dashboard links */
+
+.dashboard a {
+    color: #f6c96b;
+}

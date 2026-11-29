@@ -27,6 +27,7 @@
             <a href="index.php">Home</a>
             <a href="application.php">Pilot Application</a>
             <a href="departure.php">Mars Departure Countdown</a>
+            <a href="login.php">Employee Login</a>
         </nav>
 
     </header>
