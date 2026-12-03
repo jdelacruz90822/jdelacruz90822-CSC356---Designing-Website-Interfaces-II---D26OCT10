@@ -1,0 +1,234 @@
+
+/* Apply border-box sizing. */
+* {
+    box-sizing: border-box;
+}
+
+/* Main page styling. */
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #252044;
+    background: linear-gradient(135deg, #fff4fb, #f1edff);
+}
+
+/* Center page content. */
+.page {
+    width: min(1080px, 92%);
+    margin: 0 auto;
+    padding: 28px 0 40px;
+}
+
+/* Header layout. */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Brand name. */
+.brand {
+    font-weight: 900;
+    font-size: 1.35rem;
+    letter-spacing: .4px;
+    color: #6b3fc7;
+}
+
+/* Navigation links. */
+nav a {
+    color: #6b3fc7;
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 16px;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* Main two-column layout. */
+.layout {
+    display: grid;
+    grid-template-columns: 1.25fr .75fr;
+    gap: 22px;
+    margin-top: 28px;
+}
+
+/* Card styling. */
+.card {
+    background: rgba(255,255,255,.94);
+    border: 1px solid #eadfff;
+    border-radius: 22px;
+    padding: 24px;
+    box-shadow: 0 12px 30px rgba(88,54,145,.09);
+}
+
+/* Heading styles. */
+h1, h2 {
+    margin-top: 0;
+    color: #5d35b1;
+}
+
+/* Description text. */
+.lead {
+    color: #6c6680;
+    line-height: 1.6;
+}
+
+/* Score and timer layout. */
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+/* Statistic tiles. */
+.stat {
+    background: #f5efff;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+}
+
+.stat strong {
+    display: block;
+    font-size: 1.7rem;
+    color: #6b3fc7;
+}
+
+.stat span {
+    color: #766b8b;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+/* Game play area. */
+#playfield {
+    position: relative;
+    min-height: 300px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 2px dashed #d9c4ff;
+    background: radial-gradient(
+        circle at 20% 20%,
+        #fff 0,
+        #f8f1ff 42%,
+        #eee6ff 100%
+    );
+}
+
+/* Ready message. */
+#playMessage {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 20px;
+    color: #81749b;
+    font-weight: 700;
+}
+
+/* Star button. */
+.star {
+    position: absolute;
+    border: 0;
+    background: transparent;
+    font-size: 2.7rem;
+    cursor: pointer;
+    filter: drop-shadow(0 4px 4px rgba(123,74,190,.22));
+    transition: transform .12s ease;
+}
+
+.star:hover {
+    transform: scale(1.18) rotate(10deg);
+}
+
+/* Keyboard accessibility. */
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 3px solid #f0a6d8;
+    outline-offset: 3px;
+}
+
+/* Player name input. */
+input {
+    width: 100%;
+    border: 1px solid #d9cbed;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font: inherit;
+    margin: 8px 0 12px;
+}
+
+/* Start Game button. */
+.primary {
+    width: 100%;
+    border: 0;
+    border-radius: 12px;
+    padding: 13px 16px;
+    background: #7547c8;
+    color: white;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #58329e;
+}
+
+.primary:hover {
+    background: #8759d8;
+}
+
+/* Reset button. */
+.secondary {
+    border: 1px solid #d9cbed;
+    border-radius: 12px;
+    padding: 10px 14px;
+    background: white;
+    color: #6b3fc7;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Previous score paragraph. */
+.previous-score {
+    margin-top: 18px;
+    color: #766b8b;
+}
+
+/* Instructions. */
+.instructions {
+    line-height: 1.7;
+    color: #6c6680;
+    padding-left: 20px;
+}
+
+/* Game status. */
+#status {
+    min-height: 24px;
+    color: #6b3fc7;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+/* Responsive mobile layout. */
+@media (max-width: 760px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        margin-left: 8px;
+    }
+
+    #playfield {
+        min-height: 260px;
+    }
+}
