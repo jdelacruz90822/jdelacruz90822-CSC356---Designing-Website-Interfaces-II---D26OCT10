@@ -1,0 +1,9 @@
+{
+    "gameName": "Cinthia's Fun House",
+    "gameTitle": "Star Catcher",
+    "duration": 45,
+    "starPoints": 10,
+    "bombPenalty": 20,
+    "objectSpeed": 2.5,
+    "spawnRate": 35
+}
